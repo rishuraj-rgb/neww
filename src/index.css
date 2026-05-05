@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-primary: #ffffff;
+  --color-background: #050505;
+  --color-surface-low: #0a0a0a;
+  --color-surface-lowest: #050505;
+  --color-surface-high: #121212;
+  
+  --color-accent-mute: rgba(255, 255, 255, 0.1);
+  --color-text-mute: rgba(255, 255, 255, 0.4);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-primary font-body antialiased;
+  }
+}
+
+.editorial-kerning {
+  letter-spacing: -0.04em;
+}
+
+.grid-overlay {
+  background-image: radial-gradient(circle, #fff 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.glass-panel {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
